@@ -1,6 +1,6 @@
 cask "zeus" do
-  version "0.5.5"
-  sha256 "17a8db02791c627c90a45e36cabe03338a8481a939811147b85d032016ad27f8"
+  version "0.5.6"
+  sha256 "184c7f182a70cb3251479b0a116d24f9d7824f5152c1d627ea0cec58e168bde3"
 
   url "https://zeus-download.hyphatech.cn/zeus/releases/#{version}/Zeus-#{version}-arm64.dmg"
   name "Zeus"
